@@ -49,6 +49,4 @@ ansible-playbook -i inventory playbook.yml
 - For communication between pods, use `kubectl exec`, shared volumes, or service DNS names.
 - For SSH, you need to create users inside containers and share SSH keys securely.
 
-## Author
 
-Vibhava Ni
